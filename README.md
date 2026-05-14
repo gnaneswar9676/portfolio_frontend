@@ -1,36 +1,308 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# 🚀 FinTrack – Modern Fintech Portfolio Management Platform
 
-## Getting Started
+A modern full-stack fintech investment platform where investors can:
 
-First, run the development server:
+- 📈 Invest in Mutual Funds
+- 💰 Start & Manage SIPs
+- 📊 Track Holdings & Portfolio
+- 🧾 View Transactions
+- 👤 Manage Investor Profile
+- 🔐 Secure Authentication System
+
+Built with a premium fintech UI inspired by modern platforms like:
+
+- Groww
+- INDmoney
+- Zerodha
+- Stripe Dashboard
+
+---
+
+# ✨ Features
+
+## 🔐 Authentication
+
+- Investor Signup
+- Investor Login
+- JWT Authentication
+- Protected Routes
+- Persistent Sessions
+
+---
+
+## 📊 Dashboard
+
+- Portfolio Overview
+- Holdings Summary
+- Investment Insights
+- Charts & Analytics
+- Real-time Investment Stats
+
+---
+
+## 💼 Holdings
+
+- Live Holdings Tracking
+- Invested Amount
+- Units Allocated
+- Current NAV
+- Portfolio Value
+
+---
+
+## 🏦 Mutual Funds
+
+- Browse Mutual Funds
+- AMC Details
+- Risk Categorization
+- NAV Tracking
+
+### Actions
+
+- ✅ One-Time Investment
+- ✅ Start SIP
+
+---
+
+## 📈 SIP Management
+
+- Create SIP
+- Pause SIP
+- Resume SIP
+- Cancel SIP
+- Process Monthly Payments
+
+---
+
+## 💳 Transactions
+
+- Complete Investment History
+- SIP Transactions
+- One-time Investments
+- NAV at Purchase
+- Units Allocated
+
+---
+
+## 👤 Investor Profile
+
+- Investor Details
+- Holdings Overview
+- SIP Statistics
+- Portfolio Summary
+
+---
+
+# 🛠️ Tech Stack
+
+## Frontend
+
+- Next.js 16
+- React.js
+- Tailwind CSS
+- React Context API
+- React Hot Toast
+- Lucide React Icons
+
+---
+
+## Backend
+
+- Node.js
+- Express.js
+- PostgreSQL
+- JWT Authentication
+- Redis Cache
+
+---
+
+# 📂 Folder Structure
+
+```bash
+app/
+│
+├── dashboard/
+├── holdings/
+├── funds/
+├── sips/
+├── transactions/
+├── profile/
+│
+├── components/
+├── context/
+├── services/
+└── screenshots/
+```
+
+---
+
+# ⚙️ Installation
+
+## 1️⃣ Clone Repository
+
+```bash
+git clone https://github.com/gnaneswar9676/portfolio_frontend.git
+```
+
+---
+
+## 2️⃣ Install Dependencies
+
+```bash
+npm install
+```
+
+---
+
+## 3️⃣ Start Development Server
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+---
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+# 🔥 Environment Variables
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Create:
 
-## Learn More
+```bash
+.env.local
+```
 
-To learn more about Next.js, take a look at the following resources:
+Example:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```env
+NEXT_PUBLIC_API_URL=http://localhost:5000/api
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+---
 
-## Deploy on Vercel
+# 📸 Application Screenshots
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+---
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+# 🔐 Login Page
+
+![Login](./app/screenshots/login.png)
+
+---
+
+# 📝 Signup Page
+
+![Signup](./app/screenshots/signup.png)
+
+---
+
+# 📊 Dashboard
+
+![Dashboard](./app/screenshots/dashboard.png)
+
+---
+
+# 💼 Holdings
+
+![Holdings](./app/screenshots/holdings.png)
+
+---
+
+# 🏦 Mutual Funds
+
+![Mutual Funds](./app/screenshots/mutualfunds.png)
+
+---
+
+# 📈 SIP Investments
+
+![SIPs](./app/screenshots/sips.png)
+
+---
+
+# 💳 Transactions
+
+![Transactions](./app/screenshots/transactions.png)
+
+---
+
+# 👤 Investor Profile
+
+![Profile](./app/screenshots/profile.png)
+
+---
+
+# 🚀 Core Functionalities
+
+| Feature | Status |
+|---|---|
+| Authentication | ✅ |
+| Dashboard Analytics | ✅ |
+| Holdings Tracking | ✅ |
+| Mutual Fund Listing | ✅ |
+| One-Time Investments | ✅ |
+| SIP Management | ✅ |
+| SIP Pause/Resume | ✅ |
+| SIP Cancellation | ✅ |
+| Transaction History | ✅ |
+| Profile Management | ✅ |
+| Protected Routes | ✅ |
+| Modern Fintech UI | ✅ |
+
+---
+
+# 🎨 UI Highlights
+
+- Premium Dark Theme
+- Fintech Glassmorphism
+- Responsive Layout
+- Sticky Sidebar
+- Interactive Dashboard
+- Professional Header
+- Actionable Search
+- Animated UI Components
+
+---
+
+# 🔒 Security
+
+- JWT-based Authentication
+- Protected API Routes
+- Role-based Access
+- Secure Local Storage Handling
+
+---
+
+# 📌 Future Enhancements
+
+- 📉 Live NAV APIs
+- 📈 Portfolio Growth Graphs
+- 💸 Payment Gateway Integration
+- 🔔 Notifications System
+- 🌐 Deployment
+- 📱 Mobile Responsive Optimization
+- 🤖 AI Investment Suggestions
+
+---
+
+# 👨‍💻 Developer
+
+## Gnaneswar
+
+### GitHub
+
+🔗 https://github.com/gnaneswar9676
+
+---
+
+# ⭐ Support
+
+If you like this project:
+
+- ⭐ Star the repository
+- 🍴 Fork the project
+- 🚀 Build your own fintech platform
+
+---
+
+# 📜 License
+
+This project is for educational and portfolio purposes.
