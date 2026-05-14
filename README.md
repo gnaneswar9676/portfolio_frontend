@@ -8,14 +8,6 @@ A modern full-stack fintech investment platform where investors can:
 - 🧾 View Transactions
 - 👤 Manage Investor Profile
 - 🔐 Secure Authentication System
-
-Built with a premium fintech UI inspired by modern platforms like:
-
-- Groww
-- INDmoney
-- Zerodha
-- Stripe Dashboard
-
 ---
 
 # ✨ Features
@@ -162,19 +154,6 @@ npm run dev
 
 ---
 
-# 🔥 Environment Variables
-
-Create:
-
-```bash
-.env.local
-```
-
-Example:
-
-```env
-NEXT_PUBLIC_API_URL=http://localhost:5000/api
-```
 
 ---
 
@@ -271,35 +250,7 @@ NEXT_PUBLIC_API_URL=http://localhost:5000/api
 
 ---
 
-# 📌 Future Enhancements
 
-- 📉 Live NAV APIs
-- 📈 Portfolio Growth Graphs
-- 💸 Payment Gateway Integration
-- 🔔 Notifications System
-- 🌐 Deployment
-- 📱 Mobile Responsive Optimization
-- 🤖 AI Investment Suggestions
-
----
-
-# 👨‍💻 Developer
-
-## Gnaneswar
-
-### GitHub
-
-🔗 https://github.com/gnaneswar9676
-
----
-
-# ⭐ Support
-
-If you like this project:
-
-- ⭐ Star the repository
-- 🍴 Fork the project
-- 🚀 Build your own fintech platform
 
 ---
 
