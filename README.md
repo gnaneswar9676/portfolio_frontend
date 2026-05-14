@@ -250,10 +250,9 @@ npm run dev
 
 ---
 
+# Author
 
-
+Gnaneswar Kollimarla
 ---
-
-# 📜 License
-
-This project is for educational and portfolio purposes.
+Heysriram Perumalla
+---
